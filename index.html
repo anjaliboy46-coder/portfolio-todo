@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Task 4 Project</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            MyPortfolio
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#todo">Todo App</a></li>
+            <li><a href="#products-section">Products</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="themeBtn">
+            <i class="fas fa-moon"></i>
+        </button>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section id="home" class="hero">
+
+        <h1>Hello, I'm Anjali</h1>
+
+        <h2>Frontend Web Developer</h2>
+
+        <p>
+            Passionate about creating responsive,
+            interactive and user-friendly websites.
+        </p>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am a passionate web developer skilled in
+            HTML, CSS, JavaScript and responsive web design.
+            I enjoy building modern user interfaces and
+            interactive applications.
+        </p>
+
+        <div class="skills">
+
+            <div class="skill">
+                <p>HTML</p>
+                <div class="bar html"></div>
+            </div>
+
+            <div class="skill">
+                <p>CSS</p>
+                <div class="bar css"></div>
+            </div>
+
+            <div class="skill">
+                <p>JavaScript</p>
+                <div class="bar js"></div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+
+    <section id="projects">
+
+        <h2>Projects</h2>
+
+        <div class="project-container">
+
+            <div class="card">
+                <h3>Portfolio Website</h3>
+                <p>
+                    Personal responsive portfolio website
+                    with dark mode and animations.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Todo App</h3>
+                <p>
+                    Task management system using Local Storage.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Product Listing</h3>
+                <p>
+                    Product search, filter and sorting system.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= TODO APP ================= -->
+
+    <section id="todo">
+
+        <h2>Todo Application</h2>
+
+        <div class="todo-container">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter New Task">
+
+            <button onclick="addTask()">
+                Add Task
+            </button>
+
+            <p id="taskCount">
+                Total Tasks: 0
+            </p>
+
+            <ul id="taskList"></ul>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PRODUCT LISTING ================= -->
+
+    <section id="products-section">
+
+        <h2>Product Listing</h2>
+
+        <div class="filters">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search Products">
+
+            <select id="categoryFilter">
+
+                <option value="all">
+                    All Categories
+                </option>
+
+                <option value="Electronics">
+                    Electronics
+                </option>
+
+                <option value="Fashion">
+                    Fashion
+                </option>
+
+            </select>
+
+            <select id="sortSelect">
+
+                <option value="default">
+                    Sort By
+                </option>
+
+                <option value="low-high">
+                    Price Low to High
+                </option>
+
+                <option value="high-low">
+                    Price High to Low
+                </option>
+
+                <option value="rating">
+                    Top Rated
+                </option>
+
+            </select>
+
+        </div>
+
+        <div id="products"></div>
+
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <form id="contactForm" class="contact-form">
+
+            <input
+                type="text"
+                placeholder="Your Name"
+                required>
+
+            <input
+                type="email"
+                placeholder="Your Email"
+                required>
+
+            <textarea
+                rows="5"
+                placeholder="Your Message"
+                required></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+        <p id="successMsg"></p>
+
+    </section>
+
+    <!-- ================= PRODUCT MODAL ================= -->
+
+    <div id="productModal" class="modal">
+
+        <div class="modal-content">
+
+            <span
+                class="close"
+                onclick="closeModal()">
+
+                &times;
+
+            </span>
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalCategory"></p>
+
+            <p id="modalPrice"></p>
+
+            <p id="modalRating"></p>
+
+        </div>
+
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © 2026 Anjali | Frontend Developer
+        </p>
+
+        <div class="social-icons">
+
+            <a href="#">
+                <i class="fab fa-linkedin"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-github"></i>
+            </a>
+
+            <a href="#">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
